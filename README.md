@@ -9,14 +9,14 @@
     <a href="https://github.com/ahsaan-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://huggingface.co/Ahsaanstic"><img src="https://img.shields.io/badge/Hugging%20Face-Models%20%26%20Demos-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
   </p>  <img src="https://komarev.com/ghpvc/?username=ahsaan-dev&style=flat&color=0EA5A4&label=PROFILE+VIEWS" alt="Profile views" /></div>About Me
-I'm Muhammad Ahsaan Hassan, a developer interested in building practical software with AI, Python, and modern web technologies.
+I'm Muhammad Ahsaan Hassan, an AI-focused developer working with Python, machine learning tools, and modern web technologies to build practical software.
 
 I enjoy taking an idea from concept to a working prototype — especially AI assistants, chatbots, document-based question answering, and workflow automation.
-- Building AI-powered applications and full-stack projects.
+- Developing AI-powered applications and full-stack software.
 - Exploring LLMs, Retrieval-Augmented Generation (RAG), embeddings, and AI agents.
 - Working with APIs and tools to connect models to useful products.
-- Sharing what I learn and creating technology that helps people.
-My focus: build useful things, understand how they work, and keep improving.
+- Continuously learning, experimenting, and turning ideas into useful products.
+I value clear engineering, practical problem-solving, and continuous learning.
 
 What I'm Working With
 <div align="center">  <h3>AI & Machine Learning</h3>
@@ -32,48 +32,43 @@ What I'm Working With
   <img src="https://img.shields.io/badge/FAISS-Vector%20Search-2563EB?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" /></div>Featured AI Projects
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" /></div>Selected Projects
+A selection of projects across AI applications, agentic workflows, and software development.
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>AI Study Assistant</h3>
-      <p>An AI-powered study tool designed to help learners understand topics and study more effectively.</p>
-      <p><a href="https://huggingface.co/spaces/Ahsaanstic/AI-Study-Assistant">View live project ↗</a></p>
-      <sub>Hugging Face · AI · Education</sub>
+      <p>An AI-powered learning assistant designed to help learners explore topics, understand concepts, and study more effectively.</p>
+      <p><sub><b>Focus:</b> Applied AI · Education · Python</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>AI Interview Simulator</h3>
-      <p>An interactive AI interview practice application for preparing and improving interview performance.</p>
-      <p><a href="https://huggingface.co/spaces/ahsaan-dev/AI-Interview-Simulator">View live project ↗</a></p>
-      <sub>Hugging Face · AI · Career tools</sub>
+      <p>An interactive interview-practice application that uses AI to support career preparation and interview skill development.</p>
+      <p><sub><b>Focus:</b> Generative AI · Career tools · Python</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Multi-Agent Application</h3>
-      <p>A multi-agent project exploring how specialized AI agents can collaborate in a coordinated workflow.</p>
-      <p><a href="https://multi-agent-one-beta.vercel.app/">View live project ↗</a></p>
-      <sub>AI Agents · Multi-agent workflows</sub>
+      <h3>Multi-Agent AI System</h3>
+      <p>A project exploring coordinated AI agents, with specialized roles collaborating across a structured software workflow.</p>
+      <p><sub><b>Focus:</b> AI Agents · Workflow orchestration</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Text-to-Video</h3>
-      <p>A web application exploring text-driven video generation workflows.</p>
-      <p><a href="https://text-to-video-amber.vercel.app/">View live project ↗</a></p>
-      <sub>Generative AI · Web application</sub>
+      <h3>Text-to-Video Application</h3>
+      <p>A generative AI application exploring how text prompts can be used as the starting point for video creation workflows.</p>
+      <p><sub><b>Focus:</b> Generative AI · Application development</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>AI Office Tools</h3>
-      <p>A browser-based office utility project.</p>
-      <p><a href="https://updated-office-six.vercel.app/word">View project ↗</a></p>
-      <sub>Web development · Productivity</sub>
+      <p>A browser-based productivity project focused on making everyday document-related tasks easier to access.</p>
+      <p><sub><b>Focus:</b> Web development · Productivity</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>TIMS Beta</h3>
-      <p>A web application project currently available as a live deployment.</p>
-      <p><a href="https://tims-beta.vercel.app/">View project ↗</a></p>
-      <sub>Web application</sub>
+      <p>A web application project built as part of my ongoing exploration of practical software products.</p>
+      <p><sub><b>Focus:</b> Full-stack development · Web applications</sub></p>
     </td>
   </tr>
 </table>AI Interests
